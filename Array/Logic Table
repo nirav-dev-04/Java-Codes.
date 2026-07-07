@@ -1,0 +1,22 @@
+| No. | Problem                             | Logic                                                               |
+| --- | ----------------------------------- | ------------------------------------------------------------------- |
+| 1   | Find Max & Min                      | Traverse array once. Compare each element with max and min.         |
+| 2   | Reverse Array                       | Use two pointers: start = 0, end = n-1. Swap until start < end.     |
+| 3   | Second Largest Element              | Maintain largest and secondLargest while traversing.                |
+| 4   | Missing Number (1 to N)             | Expected Sum = n(n+1)/2. Missing = Expected Sum - Actual Sum.       |
+| 5   | Find Duplicates                     | Use HashSet. If element already exists, it is duplicate.            |
+| 6   | Remove Duplicates from Sorted Array | Use two pointers. Copy unique elements forward.                     |
+| 7   | Sum of Array Elements               | Traverse array and keep adding elements.                            |
+| 8   | Count Even and Odd Numbers          | Check num % 2 == 0 → Even else Odd.                                 |
+| 9   | Rotate Array by K Positions         | Reverse entire array → Reverse first k → Reverse remaining part.    |
+| 10  | Linear Search                       | Check every element one by one.                                     |
+| 11  | Binary Search                       | Find middle element. If target smaller go left, else go right.      |
+| 12  | Move Zeros to End                   | Use pointer for non-zero elements and shift zeros to end.           |
+| 13  | Union of Two Arrays                 | Store all elements in HashSet.                                      |
+| 14  | Intersection of Two Arrays          | Store first array in HashSet and check common elements.             |
+| 15  | Two Sum                             | Use HashMap. Check if target-current exists before storing current. |
+| 16  | Kadane's Algorithm                  | Keep currentSum and maxSum. If currentSum < 0 reset to 0.           |
+| 17  | Majority Element                    | Use Boyer-Moore Voting Algorithm (count and candidate).             |
+| 18  | Best Time to Buy and Sell Stock     | Track minimum price and maximum profit.                             |
+| 19  | Sort 0s, 1s and 2s                  | Use Low, Mid, High pointers (Dutch National Flag).                  |
+| 20  | Merge Two Sorted Arrays             | Use two pointers and compare elements one by one.                   |
