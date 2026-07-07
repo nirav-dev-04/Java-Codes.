@@ -1,0 +1,17 @@
+| No. | Question                             | Logic                                                        |
+| --- | ------------------------------------ | ------------------------------------------------------------ |
+| 1   | Reverse a String                     | Traverse from last index to first index and build new string |
+| 2   | Check Palindrome                     | Reverse the string and compare with original                 |
+| 3   | Check Anagram                        | Convert to char array → Sort both arrays → Compare           |
+| 4   | Count Vowels & Consonants            | Check every character against a,e,i,o,u                      |
+| 5   | Find Duplicate Characters            | Compare each character with remaining characters             |
+| 6   | First Non-Repeating Character        | Count frequency of each character and find first count = 1   |
+| 7   | Reverse Words in a Sentence          | Split sentence into words and print from last word           |
+| 8   | Count Words in a String              | Split by space and count array length                        |
+| 9   | Check if String Contains Only Digits | Every character must be between '0' and '9'                  |
+| 10  | Convert String to Upper/Lower Case   | Change ASCII value manually (+32 / -32)                      |
+| 11  | Find Frequency of Each Character     | For each character count how many times it appears           |
+| 12  | Remove White Spaces from String      | Ignore spaces while creating new string                      |
+| 13  | Replace a Character in String        | Traverse string and replace matching character               |
+| 14  | Remove Duplicate Characters          | Add character only if not already present                    |
+| 15  | Find Largest Word in a Sentence      | Split sentence and compare word lengths                      |
